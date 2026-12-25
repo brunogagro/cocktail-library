@@ -1,0 +1,861 @@
+[
+  {
+    "id": "amaretto-sour",
+    "navn": "Amaretto Sour",
+    "meny": "classic",
+    "base": "Amaretto",
+    "familie": "Sour",
+    "servering": "",
+    "teknikk": "Shaken",
+    "glass": "",
+    "porsjoner": 3,
+    "ingredienser": [
+      {
+        "navn": "Amaretto",
+        "mengde": 14,
+        "enhet": "cl",
+        "kat": "Liqueurs",
+        "valgfri": false
+      },
+      {
+        "navn": "Whiskey",
+        "mengde": 7,
+        "enhet": "cl",
+        "kat": "Spirits",
+        "valgfri": false
+      },
+      {
+        "navn": "Simple syrup",
+        "mengde": 7,
+        "enhet": "cl",
+        "kat": "Syrups",
+        "valgfri": false
+      },
+      {
+        "navn": "Lemon juice",
+        "mengde": 7,
+        "enhet": "cl",
+        "kat": "Fruit & juice",
+        "valgfri": false
+      },
+      {
+        "navn": "Foamee",
+        "mengde": 9,
+        "enhet": "drops",
+        "kat": "Other",
+        "valgfri": false
+      }
+    ],
+    "garnityr": "",
+    "metode": "1. Shake everything hard without ice for 10–15 seconds.\n2. Add ice and shake until the shaker is ice cold.\n3. Strain into chilled glasses and let them stand for half a minute, so the foam settles on top.",
+    "notater": "",
+    "kilde": "",
+    "tags": [],
+    "samlinger": [],
+    "provd": false,
+    "oppdatert": "2026-12-25T17:35:00Z"
+  },
+  {
+    "id": "brunos-martini",
+    "navn": "Bruno's Martini",
+    "meny": "special",
+    "base": "Gin",
+    "familie": "Spirit-forward",
+    "servering": "Served up",
+    "teknikk": "Stirred",
+    "glass": "Nick & Nora",
+    "ingredienser": [
+      {
+        "navn": "Gin",
+        "merke": "Blue Gin",
+        "mengde": 7.5,
+        "enhet": "cl",
+        "kat": "Spirits",
+        "valgfri": false
+      },
+      {
+        "navn": "Dry vermouth",
+        "merke": "Dolin Dry",
+        "mengde": 1.5,
+        "enhet": "cl",
+        "kat": "Vermouth & aperitifs",
+        "valgfri": false
+      },
+      {
+        "navn": "Orange bitters",
+        "merke": "House Orange Bitters",
+        "mengde": 1,
+        "enhet": "dash",
+        "kat": "Bitters",
+        "valgfri": false
+      }
+    ],
+    "garnityr": "Lemon twist",
+    "metode": "1. Stir everything with ice.\n2. Strain into a chilled Nick & Nora glass.\n3. Squeeze the oils from the lemon twist over the drink, then drop it in.",
+    "notater": "House Orange Bitters has its own recipe on page 298 of the book.\nOriginal measures: 2½ oz gin, ½ oz dry vermouth, 1 dash bitters.",
+    "kilde": "Welcome Home",
+    "tags": [
+      "martini"
+    ],
+    "samlinger": [],
+    "provd": false,
+    "oppdatert": "2026-12-25T16:35:00Z"
+  },
+  {
+    "id": "dont-forget-the-struggle",
+    "navn": "Don't Forget the Struggle, Don't Forget the Streets",
+    "meny": "special",
+    "base": "Mezcal",
+    "familie": "Spirit-forward",
+    "servering": "Served up",
+    "teknikk": "Stirred",
+    "glass": "Nick & Nora",
+    "ingredienser": [
+      {
+        "navn": "Mezcal",
+        "merke": "Del Maguey Chichicapa",
+        "mengde": 3,
+        "enhet": "cl",
+        "kat": "Spirits",
+        "valgfri": false
+      },
+      {
+        "navn": "Amaro",
+        "merke": "Amaro Nardini",
+        "mengde": 3,
+        "enhet": "cl",
+        "kat": "Liqueurs",
+        "valgfri": false
+      },
+      {
+        "navn": "Amontillado sherry",
+        "merke": "Lustau Los Arcos",
+        "mengde": 3,
+        "enhet": "cl",
+        "kat": "Vermouth & aperitifs",
+        "valgfri": false
+      }
+    ],
+    "garnityr": "None",
+    "metode": "1. Stir everything with ice.\n2. Strain into a chilled Nick & Nora glass.",
+    "notater": "An agave-based take on the Negroni. Sotack counts it among his simplest drinks, but the one with the longest name.\nOriginal measure: 1 oz of each.",
+    "kilde": "Al Sotack, 2015",
+    "tags": [
+      "negroni variation"
+    ],
+    "samlinger": [],
+    "provd": false,
+    "oppdatert": "2026-12-25T16:35:00Z"
+  },
+  {
+    "id": "movement-lubricant",
+    "navn": "Movement Lubricant",
+    "meny": "special",
+    "base": "Amaretto",
+    "familie": "Sour",
+    "servering": "Served up",
+    "teknikk": "Shaken",
+    "glass": "",
+    "ingredienser": [
+      {
+        "navn": "Amaretto",
+        "mengde": 4,
+        "enhet": "cl",
+        "kat": "Liqueurs",
+        "valgfri": false
+      },
+      {
+        "navn": "Cointreau",
+        "mengde": 2,
+        "enhet": "cl",
+        "kat": "Liqueurs",
+        "valgfri": false
+      },
+      {
+        "navn": "Lemon juice",
+        "merke": "fresh",
+        "mengde": 3,
+        "enhet": "cl",
+        "kat": "Fruit & juice",
+        "valgfri": false
+      },
+      {
+        "navn": "Foamee",
+        "mengde": 4,
+        "enhet": "drops",
+        "kat": "Other",
+        "valgfri": false
+      }
+    ],
+    "garnityr": "",
+    "metode": "1. Shake everything hard without ice for 10–15 seconds.\n2. Add ice and shake until the shaker is ice cold.\n3. Strain into a chilled glass and let it stand for half a minute, so the foam settles on top.",
+    "notater": "",
+    "kilde": "",
+    "tags": [],
+    "samlinger": [],
+    "provd": false,
+    "oppdatert": "2026-12-25T16:35:00Z"
+  },
+  {
+    "id": "sidecar",
+    "navn": "Sidecar",
+    "meny": "classic",
+    "base": "Cognac",
+    "familie": "Sour",
+    "servering": "Served up",
+    "teknikk": "Shaken",
+    "glass": "Coupe",
+    "ingredienser": [
+      {
+        "navn": "Cognac",
+        "merke": "preferably V.S.O.P.",
+        "mengde": 5,
+        "enhet": "cl",
+        "kat": "Spirits",
+        "valgfri": false
+      },
+      {
+        "navn": "Cointreau",
+        "merke": "or triple sec / dry curaçao",
+        "mengde": 2,
+        "enhet": "cl",
+        "kat": "Liqueurs",
+        "valgfri": false
+      },
+      {
+        "navn": "Lemon juice",
+        "merke": "freshly squeezed",
+        "mengde": 2,
+        "enhet": "cl",
+        "kat": "Fruit & juice",
+        "valgfri": false
+      },
+      {
+        "navn": "Simple syrup",
+        "merke": "for a rounder sweetness",
+        "mengde": null,
+        "enhet": "splash",
+        "kat": "Syrups",
+        "valgfri": true
+      }
+    ],
+    "garnityr": "Orange or lemon twist, oils squeezed over the drink",
+    "metode": "1. Shake everything hard with ice.\n2. Strain into a chilled coupe.\n3. Squeeze the twist over the drink.",
+    "notater": "A sugar rim can replace the simple syrup.",
+    "kilde": "",
+    "tags": [
+      "classic"
+    ],
+    "samlinger": [],
+    "provd": false,
+    "oppdatert": "2026-12-25T17:35:00Z"
+  },
+  {
+    "id": "manhattan",
+    "navn": "Manhattan",
+    "meny": "classic",
+    "base": "Rye whiskey",
+    "familie": "Spirit-forward",
+    "servering": "Served up",
+    "teknikk": "Stirred",
+    "glass": "Coupe",
+    "ingredienser": [
+      {
+        "navn": "Rye whiskey",
+        "mengde": 5,
+        "enhet": "cl",
+        "kat": "Spirits",
+        "valgfri": false,
+        "eller": [
+          "Bourbon"
+        ]
+      },
+      {
+        "navn": "Sweet vermouth",
+        "mengde": 2,
+        "enhet": "cl",
+        "kat": "Vermouth & aperitifs",
+        "valgfri": false
+      },
+      {
+        "navn": "Angostura bitters",
+        "mengde": 1,
+        "enhet": "dash",
+        "kat": "Bitters",
+        "valgfri": false
+      }
+    ],
+    "garnityr": "Cocktail cherry",
+    "metode": "1. Stir everything with ice until well chilled.\n2. Strain into a chilled coupe.\n3. Garnish with a cherry.",
+    "notater": "",
+    "kilde": "",
+    "tags": [],
+    "samlinger": [],
+    "provd": false,
+    "oppdatert": "2026-12-25T17:35:00Z"
+  },
+  {
+    "id": "gimlet",
+    "navn": "Gimlet",
+    "meny": "classic",
+    "base": "Gin",
+    "familie": "Gimlet",
+    "servering": "Served up",
+    "teknikk": "Shaken",
+    "glass": "Coupe",
+    "ingredienser": [
+      {
+        "navn": "Gin",
+        "mengde": 6,
+        "enhet": "cl",
+        "kat": "Spirits",
+        "valgfri": false
+      },
+      {
+        "navn": "Lime juice",
+        "merke": "fresh",
+        "mengde": 2,
+        "enhet": "cl",
+        "kat": "Fruit & juice",
+        "valgfri": false
+      },
+      {
+        "navn": "Simple syrup",
+        "mengde": 2,
+        "enhet": "cl",
+        "kat": "Syrups",
+        "valgfri": false
+      }
+    ],
+    "garnityr": "Lime wheel",
+    "metode": "1. Shake everything hard with ice.\n2. Strain into a chilled coupe.\n3. Garnish with a lime wheel.",
+    "notater": "",
+    "kilde": "",
+    "tags": [],
+    "samlinger": [],
+    "provd": false,
+    "oppdatert": "2026-12-25T17:35:00Z"
+  },
+  {
+    "id": "old-fashioned",
+    "navn": "Old Fashioned",
+    "meny": "classic",
+    "base": "Bourbon",
+    "familie": "Old Fashioned",
+    "servering": "On the rocks",
+    "teknikk": "Stirred",
+    "glass": "Rocks",
+    "ingredienser": [
+      {
+        "navn": "Bourbon",
+        "mengde": 6,
+        "enhet": "cl",
+        "kat": "Spirits",
+        "valgfri": false,
+        "eller": [
+          "Rye whiskey",
+          "Whiskey"
+        ]
+      },
+      {
+        "navn": "Simple syrup",
+        "mengde": 0.5,
+        "enhet": "cl",
+        "kat": "Syrups",
+        "valgfri": false
+      },
+      {
+        "navn": "Angostura bitters",
+        "mengde": 2,
+        "enhet": "dash",
+        "kat": "Bitters",
+        "valgfri": false
+      }
+    ],
+    "garnityr": "Orange twist",
+    "metode": "1. Stir everything with ice in a mixing glass.\n2. Strain into a rocks glass over a large ice cube.\n3. Squeeze the orange twist over the drink and drop it in.",
+    "notater": "A dash of orange bitters works well alongside the Angostura.",
+    "kilde": "",
+    "tags": [],
+    "samlinger": [],
+    "provd": false,
+    "oppdatert": "2026-12-25T17:35:00Z"
+  },
+  {
+    "id": "margarita",
+    "navn": "Margarita",
+    "meny": "classic",
+    "base": "Tequila",
+    "familie": "Margarita",
+    "servering": "Served up",
+    "teknikk": "Shaken",
+    "glass": "Coupe",
+    "ingredienser": [
+      {
+        "navn": "Tequila",
+        "merke": "blanco",
+        "mengde": 5,
+        "enhet": "cl",
+        "kat": "Spirits",
+        "valgfri": false
+      },
+      {
+        "navn": "Cointreau",
+        "mengde": 2,
+        "enhet": "cl",
+        "kat": "Liqueurs",
+        "valgfri": false,
+        "eller": [
+          "Triple sec"
+        ]
+      },
+      {
+        "navn": "Lime juice",
+        "merke": "fresh",
+        "mengde": 1.5,
+        "enhet": "cl",
+        "kat": "Fruit & juice",
+        "valgfri": false
+      }
+    ],
+    "garnityr": "Salt rim, lime wedge",
+    "metode": "1. Run a lime wedge around half the rim and dip it in salt.\n2. Shake everything hard with ice.\n3. Strain into the glass.",
+    "notater": "For a rounder drink, add 0.5 cl simple syrup or agave syrup.",
+    "kilde": "",
+    "tags": [],
+    "samlinger": [],
+    "provd": false,
+    "oppdatert": "2026-12-25T17:35:00Z"
+  },
+  {
+    "id": "negroni",
+    "navn": "Negroni",
+    "meny": "classic",
+    "base": "Gin",
+    "familie": "Spirit-forward",
+    "servering": "On the rocks",
+    "teknikk": "Stirred",
+    "glass": "Rocks",
+    "ingredienser": [
+      {
+        "navn": "Gin",
+        "mengde": 3,
+        "enhet": "cl",
+        "kat": "Spirits",
+        "valgfri": false
+      },
+      {
+        "navn": "Campari",
+        "mengde": 3,
+        "enhet": "cl",
+        "kat": "Vermouth & aperitifs",
+        "valgfri": false
+      },
+      {
+        "navn": "Sweet vermouth",
+        "mengde": 3,
+        "enhet": "cl",
+        "kat": "Vermouth & aperitifs",
+        "valgfri": false
+      }
+    ],
+    "garnityr": "Orange twist",
+    "metode": "1. Stir everything with ice.\n2. Strain into a rocks glass over fresh ice.\n3. Garnish with an orange twist.",
+    "notater": "",
+    "kilde": "",
+    "tags": [],
+    "samlinger": [],
+    "provd": false,
+    "oppdatert": "2026-12-25T17:35:00Z"
+  },
+  {
+    "id": "daiquiri",
+    "navn": "Daiquiri",
+    "meny": "classic",
+    "base": "White rum",
+    "familie": "Daiquiri",
+    "servering": "Served up",
+    "teknikk": "Shaken",
+    "glass": "Coupe",
+    "ingredienser": [
+      {
+        "navn": "White rum",
+        "mengde": 6,
+        "enhet": "cl",
+        "kat": "Spirits",
+        "valgfri": false,
+        "eller": [
+          "Dark rum"
+        ]
+      },
+      {
+        "navn": "Lime juice",
+        "merke": "fresh",
+        "mengde": 2,
+        "enhet": "cl",
+        "kat": "Fruit & juice",
+        "valgfri": false
+      },
+      {
+        "navn": "Simple syrup",
+        "mengde": 1.5,
+        "enhet": "cl",
+        "kat": "Syrups",
+        "valgfri": false
+      }
+    ],
+    "garnityr": "Lime wheel",
+    "metode": "1. Shake everything hard with ice.\n2. Strain into a chilled coupe.\n3. Garnish with a lime wheel.",
+    "notater": "Classic with white rum. The Plantation Barbados gives a rounder, richer version.",
+    "kilde": "",
+    "tags": [],
+    "samlinger": [],
+    "provd": false,
+    "oppdatert": "2026-12-25T17:35:00Z"
+  },
+  {
+    "id": "dry-martini",
+    "navn": "Dry Martini",
+    "meny": "classic",
+    "base": "Gin",
+    "familie": "Spirit-forward",
+    "servering": "Served up",
+    "teknikk": "Stirred",
+    "glass": "Martini",
+    "ingredienser": [
+      {
+        "navn": "Gin",
+        "mengde": 6,
+        "enhet": "cl",
+        "kat": "Spirits",
+        "valgfri": false
+      },
+      {
+        "navn": "Dry vermouth",
+        "mengde": 1,
+        "enhet": "cl",
+        "kat": "Vermouth & aperitifs",
+        "valgfri": false
+      }
+    ],
+    "garnityr": "Lemon twist or olive",
+    "metode": "1. Stir with plenty of ice until ice cold.\n2. Strain into a chilled martini glass.\n3. Squeeze the lemon twist over the drink, or add an olive.",
+    "notater": "",
+    "kilde": "",
+    "tags": [],
+    "samlinger": [],
+    "provd": false,
+    "oppdatert": "2026-12-25T17:35:00Z"
+  },
+  {
+    "id": "tom-collins",
+    "navn": "Tom Collins",
+    "meny": "classic",
+    "base": "Gin",
+    "familie": "Fizz",
+    "servering": "Long",
+    "teknikk": "Built",
+    "glass": "Highball",
+    "ingredienser": [
+      {
+        "navn": "Gin",
+        "mengde": 4.5,
+        "enhet": "cl",
+        "kat": "Spirits",
+        "valgfri": false
+      },
+      {
+        "navn": "Lemon juice",
+        "merke": "fresh",
+        "mengde": 3,
+        "enhet": "cl",
+        "kat": "Fruit & juice",
+        "valgfri": false
+      },
+      {
+        "navn": "Simple syrup",
+        "mengde": 1.5,
+        "enhet": "cl",
+        "kat": "Syrups",
+        "valgfri": false
+      },
+      {
+        "navn": "Soda",
+        "mengde": 6,
+        "enhet": "cl",
+        "kat": "Mixers",
+        "valgfri": false
+      }
+    ],
+    "garnityr": "Lemon slice",
+    "metode": "1. Build gin, lemon juice and syrup over ice in a tall glass.\n2. Top with soda and stir gently.\n3. Garnish with a lemon slice.",
+    "notater": "",
+    "kilde": "",
+    "tags": [],
+    "samlinger": [],
+    "provd": false,
+    "oppdatert": "2026-12-25T17:35:00Z"
+  },
+  {
+    "id": "rob-roy",
+    "navn": "Rob Roy",
+    "meny": "classic",
+    "base": "Scotch",
+    "familie": "Spirit-forward",
+    "servering": "Served up",
+    "teknikk": "Stirred",
+    "glass": "Coupe",
+    "ingredienser": [
+      {
+        "navn": "Scotch",
+        "mengde": 4.5,
+        "enhet": "cl",
+        "kat": "Spirits",
+        "valgfri": false
+      },
+      {
+        "navn": "Sweet vermouth",
+        "mengde": 2.5,
+        "enhet": "cl",
+        "kat": "Vermouth & aperitifs",
+        "valgfri": false
+      },
+      {
+        "navn": "Angostura bitters",
+        "mengde": 1,
+        "enhet": "dash",
+        "kat": "Bitters",
+        "valgfri": false
+      }
+    ],
+    "garnityr": "Cocktail cherry",
+    "metode": "1. Stir everything with ice until well chilled.\n2. Strain into a chilled coupe.\n3. Garnish with a cherry.",
+    "notater": "A Manhattan with Scotch.",
+    "kilde": "",
+    "tags": [],
+    "samlinger": [],
+    "provd": false,
+    "oppdatert": "2026-12-25T17:35:00Z"
+  },
+  {
+    "id": "cosmopolitan",
+    "navn": "Cosmopolitan",
+    "meny": "classic",
+    "base": "Vodka",
+    "familie": "Sour",
+    "servering": "Served up",
+    "teknikk": "Shaken",
+    "glass": "Martini",
+    "ingredienser": [
+      {
+        "navn": "Vodka",
+        "merke": "citrus vodka if you have it",
+        "mengde": 4,
+        "enhet": "cl",
+        "kat": "Spirits",
+        "valgfri": false
+      },
+      {
+        "navn": "Cointreau",
+        "mengde": 1.5,
+        "enhet": "cl",
+        "kat": "Liqueurs",
+        "valgfri": false,
+        "eller": [
+          "Triple sec"
+        ]
+      },
+      {
+        "navn": "Lime juice",
+        "merke": "fresh",
+        "mengde": 1.5,
+        "enhet": "cl",
+        "kat": "Fruit & juice",
+        "valgfri": false
+      },
+      {
+        "navn": "Cranberry juice",
+        "mengde": 3,
+        "enhet": "cl",
+        "kat": "Fruit & juice",
+        "valgfri": false
+      }
+    ],
+    "garnityr": "Orange or lemon twist",
+    "metode": "1. Shake everything hard with ice.\n2. Strain into a chilled glass.\n3. Squeeze the twist over the drink.",
+    "notater": "With 50 % vodka the drink gets stronger. Use 3 cl for a softer one.",
+    "kilde": "",
+    "tags": [],
+    "samlinger": [],
+    "provd": false,
+    "oppdatert": "2026-12-25T17:35:00Z"
+  },
+  {
+    "id": "white-lady",
+    "navn": "White Lady",
+    "meny": "classic",
+    "base": "Gin",
+    "familie": "Sour",
+    "servering": "Served up",
+    "teknikk": "Shaken",
+    "glass": "Coupe",
+    "ingredienser": [
+      {
+        "navn": "Gin",
+        "mengde": 4,
+        "enhet": "cl",
+        "kat": "Spirits",
+        "valgfri": false
+      },
+      {
+        "navn": "Cointreau",
+        "mengde": 3,
+        "enhet": "cl",
+        "kat": "Liqueurs",
+        "valgfri": false,
+        "eller": [
+          "Triple sec"
+        ]
+      },
+      {
+        "navn": "Lemon juice",
+        "merke": "fresh",
+        "mengde": 2,
+        "enhet": "cl",
+        "kat": "Fruit & juice",
+        "valgfri": false
+      }
+    ],
+    "garnityr": "Lemon twist",
+    "metode": "1. Shake everything hard with ice.\n2. Strain into a chilled coupe.\n3. Squeeze the lemon twist over the drink.",
+    "notater": "",
+    "kilde": "",
+    "tags": [],
+    "samlinger": [],
+    "provd": false,
+    "oppdatert": "2026-12-25T17:35:00Z"
+  },
+  {
+    "id": "whiskey-sour",
+    "navn": "Whiskey Sour",
+    "meny": "classic",
+    "base": "Bourbon",
+    "familie": "Sour",
+    "servering": "On the rocks",
+    "teknikk": "Shaken",
+    "glass": "Rocks",
+    "ingredienser": [
+      {
+        "navn": "Bourbon",
+        "mengde": 4.5,
+        "enhet": "cl",
+        "kat": "Spirits",
+        "valgfri": false,
+        "eller": [
+          "Rye whiskey",
+          "Whiskey"
+        ]
+      },
+      {
+        "navn": "Lemon juice",
+        "merke": "fresh",
+        "mengde": 2.5,
+        "enhet": "cl",
+        "kat": "Fruit & juice",
+        "valgfri": false
+      },
+      {
+        "navn": "Simple syrup",
+        "mengde": 2,
+        "enhet": "cl",
+        "kat": "Syrups",
+        "valgfri": false
+      }
+    ],
+    "garnityr": "Lemon slice",
+    "metode": "1. Shake everything hard with ice.\n2. Strain into a rocks glass over fresh ice.\n3. Garnish with a lemon slice.",
+    "notater": "A few drops of Foamee or an egg white gives a foamy top. Shake without ice first.",
+    "kilde": "",
+    "tags": [],
+    "samlinger": [],
+    "provd": false,
+    "oppdatert": "2026-12-25T17:35:00Z"
+  },
+  {
+    "id": "godfather",
+    "navn": "Godfather",
+    "meny": "classic",
+    "base": "Scotch",
+    "familie": "Spirit-forward",
+    "servering": "On the rocks",
+    "teknikk": "Built",
+    "glass": "Rocks",
+    "ingredienser": [
+      {
+        "navn": "Scotch",
+        "mengde": 3.5,
+        "enhet": "cl",
+        "kat": "Spirits",
+        "valgfri": false
+      },
+      {
+        "navn": "Amaretto",
+        "mengde": 3.5,
+        "enhet": "cl",
+        "kat": "Liqueurs",
+        "valgfri": false
+      }
+    ],
+    "garnityr": "None",
+    "metode": "1. Pour both over ice in a rocks glass.\n2. Stir gently.",
+    "notater": "",
+    "kilde": "",
+    "tags": [],
+    "samlinger": [],
+    "provd": false,
+    "oppdatert": "2026-12-25T17:35:00Z"
+  },
+  {
+    "id": "caipirinha",
+    "navn": "Caipirinha",
+    "meny": "classic",
+    "base": "Cachaça",
+    "familie": "Smash",
+    "servering": "On the rocks",
+    "teknikk": "Built",
+    "glass": "Rocks",
+    "ingredienser": [
+      {
+        "navn": "Cachaça",
+        "mengde": 6,
+        "enhet": "cl",
+        "kat": "Spirits",
+        "valgfri": false
+      },
+      {
+        "navn": "Lime",
+        "merke": "cut into wedges",
+        "mengde": 1,
+        "enhet": "pcs",
+        "kat": "Fruit & juice",
+        "valgfri": false
+      },
+      {
+        "navn": "Simple syrup",
+        "merke": "or 2 tsp white sugar",
+        "mengde": 2,
+        "enhet": "cl",
+        "kat": "Syrups",
+        "valgfri": false
+      }
+    ],
+    "garnityr": "None",
+    "metode": "1. Muddle the lime wedges with the syrup in a rocks glass.\n2. Fill with crushed ice and add the cachaça.\n3. Stir from the bottom up.",
+    "notater": "",
+    "kilde": "",
+    "tags": [],
+    "samlinger": [],
+    "provd": false,
+    "oppdatert": "2026-12-25T17:35:00Z"
+  }
+]

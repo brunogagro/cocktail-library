@@ -1,0 +1,160 @@
+{
+  "always": [
+    "lemon",
+    "lemon juice",
+    "simple syrup"
+  ],
+  "have": [
+    "amaretto",
+    "angostura bitters",
+    "blueberry liqueur",
+    "cachaça",
+    "cognac",
+    "cointreau",
+    "dark rum",
+    "foamee",
+    "gin",
+    "lime",
+    "orange bitters",
+    "pink gin",
+    "scotch",
+    "vodka",
+    "whiskey"
+  ],
+  "custom": [
+    {
+      "navn": "Cachaça",
+      "kat": "Spirits"
+    },
+    {
+      "navn": "Blueberry liqueur",
+      "kat": "Liqueurs"
+    }
+  ],
+  "flasker": [
+    {
+      "cl": 100,
+      "id": "f-tanq-1",
+      "navn": "Tanqueray Gin",
+      "niva": 1,
+      "type": "gin"
+    },
+    {
+      "cl": 100,
+      "id": "f-tanq-2",
+      "navn": "Tanqueray Gin",
+      "niva": 1,
+      "type": "gin"
+    },
+    {
+      "cl": 100,
+      "id": "f-tanq-3",
+      "navn": "Tanqueray Gin",
+      "niva": 0.4,
+      "notat": "Opened",
+      "type": "gin"
+    },
+    {
+      "cl": 70,
+      "id": "f-larios",
+      "navn": "Larios Rosé Premium Gin Mediterránea",
+      "niva": 0.35714285714285715,
+      "type": "pink gin"
+    },
+    {
+      "cl": 100,
+      "id": "f-chivas",
+      "navn": "Chivas Regal 12",
+      "niva": 1,
+      "type": "scotch"
+    },
+    {
+      "cl": 70,
+      "id": "f-heagle",
+      "navn": "Highland Eagle Blended Scotch",
+      "niva": 0.7857142857142857,
+      "type": "scotch"
+    },
+    {
+      "cl": 70,
+      "id": "f-smirnoff",
+      "navn": "Smirnoff No. 57",
+      "niva": 0.8571428571428571,
+      "notat": "100 proof",
+      "type": "vodka"
+    },
+    {
+      "cl": 70,
+      "id": "f-plantation",
+      "navn": "Plantation Barbados Grande Réserve",
+      "niva": 0.7142857142857143,
+      "type": "dark rum"
+    },
+    {
+      "cl": 70,
+      "id": "f-51",
+      "navn": "Cachaça 51",
+      "niva": 0.7142857142857143,
+      "notat": "Brazil",
+      "type": "cachaça"
+    },
+    {
+      "cl": 70,
+      "id": "f-4pontes",
+      "navn": "4 Pontes Prata",
+      "niva": 0.2857142857142857,
+      "notat": "Aguardente",
+      "type": "cachaça"
+    },
+    {
+      "cl": 100,
+      "id": "f-larsen",
+      "navn": "Larsen VS",
+      "niva": 1,
+      "notat": "Single grape",
+      "type": "cognac"
+    },
+    {
+      "cl": 5,
+      "id": "f-braastad",
+      "navn": "Braastad VSOP",
+      "niva": 1,
+      "type": "cognac"
+    },
+    {
+      "cl": 100,
+      "id": "f-disaronno",
+      "navn": "Disaronno",
+      "niva": 0.75,
+      "type": "amaretto"
+    },
+    {
+      "cl": 50,
+      "id": "f-blabar",
+      "navn": "Homemade blueberry liqueur",
+      "niva": 0.8,
+      "type": "blueberry liqueur"
+    },
+    {
+      "cl": 10,
+      "id": "f-ango-or",
+      "navn": "Angostura Orange Bitters",
+      "niva": 1,
+      "type": "orange bitters"
+    },
+    {
+      "id": "f-cointreau",
+      "navn": "Cointreau",
+      "type": "cointreau",
+      "cl": 100,
+      "niva": 1
+    },
+    {
+      "id": "f-ango",
+      "navn": "Angostura Aromatic Bitters",
+      "type": "angostura bitters",
+      "cl": 20,
+      "niva": 1
+    }
+  ]
+}
